@@ -1,13 +1,13 @@
 {
-  "changed": "2026-12-18",
+  "changed": "2026-12-19",
   "numbers": {
-    "ai_coding_seconds": 3726283,
-    "coding_days": 514,
-    "daily_average_seconds": 12991,
+    "ai_coding_seconds": 3745735,
+    "coding_days": 515,
+    "daily_average_seconds": 13004,
     "editors": [
       [
         "Claude Code",
-        3526419
+        3545871
       ],
       [
         "IntelliJ IDEA",
@@ -50,27 +50,27 @@
       ],
       [
         "Markdown",
-        1625661
+        1639837
       ],
       [
         "Other",
-        1107896
+        1109583
       ],
       [
         "HTML",
-        191684
+        191751
+      ],
+      [
+        "Python",
+        184664
       ],
       [
         "JavaScript",
         183140
       ],
       [
-        "Python",
-        181439
-      ],
-      [
         "Text",
-        122702
+        122728
       ],
       [
         "CSS",
@@ -82,7 +82,7 @@
       ],
       [
         "Bash",
-        87088
+        87106
       ],
       [
         "Kotlin",
@@ -96,7 +96,7 @@
     "operating_systems": [
       [
         "Linux",
-        4904172
+        4923624
       ],
       [
         "Windows",
@@ -104,6 +104,6 @@
       ]
     ],
     "since": "2023-10-23",
-    "total_seconds": 6677584
+    "total_seconds": 6697036
   }
 }
